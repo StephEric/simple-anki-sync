@@ -503,9 +503,12 @@ export default class SimpleAnkiSyncPlugin extends Plugin {
       }
 
       // LaTeX
-      let frontHtml = this.convertLatexDelimiters(frontMed.content);
-      let backHtml = this.convertLatexDelimiters(backMed.content);
+      // let frontHtml = this.convertLatexDelimiters(frontMed.content);
+      // let backHtml = this.convertLatexDelimiters(backMed.content);
 
+      // cancel LateX transformation
+      let frontHtml = frontMed.content;
+      let backHtml = backMed.content;
       // Convert Markdown bold to HTML bold
       frontHtml = this.convertMarkdownBoldToHtml(frontHtml);
       backHtml = this.convertMarkdownBoldToHtml(backHtml);
